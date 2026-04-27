@@ -1,2 +1,2 @@
-smsframework >= 0.0.9
+smsframework >= 0.0.9.post3
 requests >= 2.18.4
